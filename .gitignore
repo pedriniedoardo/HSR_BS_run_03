@@ -20,3 +20,4 @@ resources/
 *.out
 *.log
 *.err
+*.pdf
