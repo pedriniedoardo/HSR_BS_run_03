@@ -39,7 +39,7 @@ folder_object <- "../../out/object/05_DE_sc/"
 
 # read in the data --------------------------------------------------------
 sobj <- readRDS("../../out/object/sobj_processed_donor.rds")
-DimPlot(scobj,group.by = var_celltype,label = T,repel = T)
+DimPlot(sobj,group.by = var_celltype,label = T,repel = T)
 
 DefaultAssay(sobj) <- "RNA"
 
